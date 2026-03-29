@@ -1,0 +1,11 @@
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Models\bin\Debug\net8.0\ECommerceApp.Models.deps.json
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Models\bin\Debug\net8.0\ECommerceApp.Models.dll
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Models\bin\Debug\net8.0\ECommerceApp.Models.pdb
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Models\obj\Debug\net8.0\ECommerceApp.Models.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Models\obj\Debug\net8.0\ECommerceApp.Models.AssemblyInfoInputs.cache
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Models\obj\Debug\net8.0\ECommerceApp.Models.AssemblyInfo.cs
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Models\obj\Debug\net8.0\ECommerceApp.Models.csproj.CoreCompileInputs.cache
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Models\obj\Debug\net8.0\ECommerceApp.Models.dll
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Models\obj\Debug\net8.0\refint\ECommerceApp.Models.dll
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Models\obj\Debug\net8.0\ECommerceApp.Models.pdb
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Models\obj\Debug\net8.0\ref\ECommerceApp.Models.dll

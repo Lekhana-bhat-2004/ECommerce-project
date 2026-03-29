@@ -1,0 +1,17 @@
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\bin\Debug\net8.0\ECommerceApp.Services.deps.json
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\bin\Debug\net8.0\ECommerceApp.Services.dll
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\bin\Debug\net8.0\ECommerceApp.Services.pdb
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\bin\Debug\net8.0\ECommerceApp.DataAccess.dll
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\bin\Debug\net8.0\ECommerceApp.Models.dll
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\bin\Debug\net8.0\ECommerceApp.DataAccess.pdb
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\bin\Debug\net8.0\ECommerceApp.Models.pdb
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\obj\Debug\net8.0\ECommerceApp.Services.csproj.AssemblyReference.cache
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\obj\Debug\net8.0\ECommerceApp.Services.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\obj\Debug\net8.0\ECommerceApp.Services.AssemblyInfoInputs.cache
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\obj\Debug\net8.0\ECommerceApp.Services.AssemblyInfo.cs
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\obj\Debug\net8.0\ECommerceApp.Services.csproj.CoreCompileInputs.cache
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\obj\Debug\net8.0\ECommerc.2EBAC109.Up2Date
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\obj\Debug\net8.0\ECommerceApp.Services.dll
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\obj\Debug\net8.0\refint\ECommerceApp.Services.dll
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\obj\Debug\net8.0\ECommerceApp.Services.pdb
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.Services\obj\Debug\net8.0\ref\ECommerceApp.Services.dll

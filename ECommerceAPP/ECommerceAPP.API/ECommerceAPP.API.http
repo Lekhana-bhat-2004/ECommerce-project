@@ -1,0 +1,6 @@
+@ECommerceAPP.API_HostAddress = http://localhost:5148
+
+GET {{ECommerceAPP.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

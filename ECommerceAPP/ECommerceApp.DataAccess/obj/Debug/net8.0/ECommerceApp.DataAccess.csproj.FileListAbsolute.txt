@@ -1,0 +1,15 @@
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.DataAccess\bin\Debug\net8.0\ECommerceApp.DataAccess.deps.json
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.DataAccess\bin\Debug\net8.0\ECommerceApp.DataAccess.dll
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.DataAccess\bin\Debug\net8.0\ECommerceApp.DataAccess.pdb
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.DataAccess\bin\Debug\net8.0\ECommerceApp.Models.dll
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.DataAccess\bin\Debug\net8.0\ECommerceApp.Models.pdb
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.DataAccess\obj\Debug\net8.0\ECommerceApp.DataAccess.csproj.AssemblyReference.cache
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.DataAccess\obj\Debug\net8.0\ECommerceApp.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.DataAccess\obj\Debug\net8.0\ECommerceApp.DataAccess.AssemblyInfoInputs.cache
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.DataAccess\obj\Debug\net8.0\ECommerceApp.DataAccess.AssemblyInfo.cs
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.DataAccess\obj\Debug\net8.0\ECommerceApp.DataAccess.csproj.CoreCompileInputs.cache
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.DataAccess\obj\Debug\net8.0\ECommerc.63FFB331.Up2Date
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.DataAccess\obj\Debug\net8.0\ECommerceApp.DataAccess.dll
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.DataAccess\obj\Debug\net8.0\refint\ECommerceApp.DataAccess.dll
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.DataAccess\obj\Debug\net8.0\ECommerceApp.DataAccess.pdb
+C:\Users\6136951\source\PROJECT\ECommerceAPP\ECommerceApp.DataAccess\obj\Debug\net8.0\ref\ECommerceApp.DataAccess.dll

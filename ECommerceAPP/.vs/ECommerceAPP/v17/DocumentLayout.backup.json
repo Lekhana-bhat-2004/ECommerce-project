@@ -1,0 +1,1078 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\repositories\\wishlistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\repositories\\wishlistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\repositories\\orderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\interfaces\\iorderrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\implementations\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\implementations\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.models\\entities\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|solutionrelative:ecommerceapp.models\\entities\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\implementations\\inventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\implementations\\inventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\interfaces\\inventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\interfaces\\inventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\interfaces\\icategoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.api\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|solutionrelative:ecommerceapp.api\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\repositories\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\repositories\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|solutionrelative:ecommerceapp.api\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|solutionrelative:ecommerceapp.api\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\implementations\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|solutionrelative:ecommerceapp.api\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|solutionrelative:ecommerceapp.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|solutionrelative:ecommerceapp.api\\middleware\\exceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\repositories\\categoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\implementations\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\implementations\\categoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\repositories\\addressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\repositories\\addressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.models\\entities\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|solutionrelative:ecommerceapp.models\\entities\\inventory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\interfaces\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\interfaces\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.models\\dtos\\order\\orderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|solutionrelative:ecommerceapp.models\\dtos\\order\\orderdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.models\\entities\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|solutionrelative:ecommerceapp.models\\entities\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.models\\dtos\\common\\pagedresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|solutionrelative:ecommerceapp.models\\dtos\\common\\pagedresultdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.models\\dtos\\cart\\cartdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|solutionrelative:ecommerceapp.models\\dtos\\cart\\cartdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.models\\dtos\\auth\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|solutionrelative:ecommerceapp.models\\dtos\\auth\\authdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\implementations\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\implementations\\cartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\interfaces\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\repositories\\userrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\helpers\\jwthelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.models\\ecommerceapp.models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|solutionrelative:ecommerceapp.models\\ecommerceapp.models.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|solutionrelative:ecommerceapp.api\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.api\\controllers\\wishlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|solutionrelative:ecommerceapp.api\\controllers\\wishlistcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\interfaces\\iwishlistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\interfaces\\iwishlistrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\ecommerceapp.dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\ecommerceapp.dataaccess.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.models\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|solutionrelative:ecommerceapp.models\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\repositories\\couponrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\repositories\\couponrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\dbconnectionfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|solutionrelative:ecommerceapp.api\\controllers\\categoriescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.api\\ecommerceapp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|solutionrelative:ecommerceapp.api\\ecommerceapp.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\implementations\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\implementations\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.models\\dtos\\product\\productdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|solutionrelative:ecommerceapp.models\\dtos\\product\\productdtos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\implementations\\couponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\implementations\\couponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\implementations\\addressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\implementations\\addressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|solutionrelative:ecommerceapp.models\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.models\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|solutionrelative:ecommerceapp.models\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.models\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|solutionrelative:ecommerceapp.models\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.models\\entities\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|solutionrelative:ecommerceapp.models\\entities\\coupon.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.models\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|solutionrelative:ecommerceapp.models\\entities\\category.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.models\\entities\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8C16B700-B7F4-42B1-8262-5F52AA072748}|ECommerceApp.Models\\ECommerceApp.Models.csproj|solutionrelative:ecommerceapp.models\\entities\\address.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\repositories\\inventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\repositories\\inventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\interfaces\\iuserrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\interfaces\\iinventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\interfaces\\iinventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\interfaces\\icouponrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\interfaces\\icouponrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\interfaces\\icategoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\interfaces\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\interfaces\\icartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.dataaccess\\interfaces\\iaddressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5D558A8A-5CC9-4606-A52D-D47E83167CEC}|ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj|solutionrelative:ecommerceapp.dataaccess\\interfaces\\iaddressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{4C48B823-DA84-46A2-9E11-52D862B43064}|ECommerceAPP.API\\ECommerceAPP.API.csproj|solutionrelative:ecommerceapp.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\interfaces\\iaddressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\interfaces\\iaddressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\interfaces\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\interfaces\\icartservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\interfaces\\icouponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\interfaces\\icouponservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|c:\\users\\6136951\\source\\project\\ecommerceapp\\ecommerceapp.services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FFD8C617-0683-4B94-9959-6017BD9E3C99}|ECommerceApp.Services\\ECommerceApp.Services.csproj|solutionrelative:ecommerceapp.services\\interfaces\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "InventoryService.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Implementations\\InventoryService.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Implementations\\InventoryService.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Implementations\\InventoryService.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Implementations\\InventoryService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T05:13:34.321Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Implementations\\OrderService.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Implementations\\OrderService.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Implementations\\OrderService.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Implementations\\OrderService.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAYwFgAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:43:44.408Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\Cart.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Models\\Entities\\Cart.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\Cart.cs",
+              "RelativeToolTip": "ECommerceApp.Models\\Entities\\Cart.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAswBQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:30:55.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IOrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\IOrderRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Interfaces\\IOrderRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\IOrderRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Interfaces\\IOrderRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAzwA0AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T10:01:00.728Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "OrderRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\OrderRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Repositories\\OrderRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\OrderRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Repositories\\OrderRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADoAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:37:45.089Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WishlistRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\WishlistRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Repositories\\WishlistRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\WishlistRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Repositories\\WishlistRepository.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwAkAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T06:34:39.69Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "InventoryService.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Interfaces\\InventoryService.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Interfaces\\InventoryService.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Interfaces\\InventoryService.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Interfaces\\InventoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T05:12:42.293Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ICategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Interfaces\\ICategoryService.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Interfaces\\ICategoryService.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Interfaces\\ICategoryService.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Interfaces\\ICategoryService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T05:09:45.366Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "ECommerceAPP.API\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Controllers\\CartController.cs",
+              "RelativeToolTip": "ECommerceAPP.API\\Controllers\\CartController.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAAAkwBsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T05:22:28.261Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\CartRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Repositories\\CartRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\CartRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Repositories\\CartRepository.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAkwAwAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:36:42.533Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "ECommerceAPP.API\\Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "ECommerceAPP.API\\Controllers\\AdminController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAQwEQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T05:23:41.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "ECommerceAPP.API\\Controllers\\OrdersController.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "ECommerceAPP.API\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAEoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T05:23:06.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Implementations\\AuthService.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Implementations\\AuthService.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Implementations\\AuthService.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Implementations\\AuthService.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAAAswBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:36:55.457Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\CategoryRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Repositories\\CategoryRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\CategoryRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Repositories\\CategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:33:46.86Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "CategoryService.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Implementations\\CategoryService.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Implementations\\CategoryService.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Implementations\\CategoryService.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Implementations\\CategoryService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T05:11:24.548Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ExceptionMiddleware.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "ECommerceAPP.API\\Middleware\\ExceptionMiddleware.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Middleware\\ExceptionMiddleware.cs",
+              "RelativeToolTip": "ECommerceAPP.API\\Middleware\\ExceptionMiddleware.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAAAEoAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T18:10:24.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "ECommerceAPP.API\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "ECommerceAPP.API\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAQwBgAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T05:19:20.454Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Program.cs",
+              "RelativeDocumentMoniker": "ECommerceAPP.API\\Program.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Program.cs",
+              "RelativeToolTip": "ECommerceAPP.API\\Program.cs",
+              "ViewState": "AgIAAGMAAAAAAAAAAAAAAHcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:44:54.698Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Inventory.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\Inventory.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Models\\Entities\\Inventory.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\Inventory.cs",
+              "RelativeToolTip": "ECommerceApp.Models\\Entities\\Inventory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAABAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:37:38.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AddressRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\AddressRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Repositories\\AddressRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\AddressRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Repositories\\AddressRepository.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwBYAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T15:34:20.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Interfaces\\IOrderService.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Interfaces\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Interfaces\\IOrderService.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Interfaces\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:25:09.611Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "OrderDtos.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\DTOs\\Order\\OrderDtos.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Models\\DTOs\\Order\\OrderDtos.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\DTOs\\Order\\OrderDtos.cs",
+              "RelativeToolTip": "ECommerceApp.Models\\DTOs\\Order\\OrderDtos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T05:04:21.838Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\CartItem.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Models\\Entities\\CartItem.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\CartItem.cs",
+              "RelativeToolTip": "ECommerceApp.Models\\Entities\\CartItem.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:33:09.829Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "PagedResultDto.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\DTOs\\Common\\PagedResultDto.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Models\\DTOs\\Common\\PagedResultDto.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\DTOs\\Common\\PagedResultDto.cs",
+              "RelativeToolTip": "ECommerceApp.Models\\DTOs\\Common\\PagedResultDto.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAA3wAMAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T04:44:45.832Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "CartDtos.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\DTOs\\Cart\\CartDtos.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Models\\DTOs\\Cart\\CartDtos.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\DTOs\\Cart\\CartDtos.cs",
+              "RelativeToolTip": "ECommerceApp.Models\\DTOs\\Cart\\CartDtos.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAUwC8AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T05:01:20.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AuthDtos.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\DTOs\\Auth\\AuthDtos.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Models\\DTOs\\Auth\\AuthDtos.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\DTOs\\Auth\\AuthDtos.cs",
+              "RelativeToolTip": "ECommerceApp.Models\\DTOs\\Auth\\AuthDtos.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA1wBYAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T04:54:15.622Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAoAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:35:14.903Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CartService.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Implementations\\CartService.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Implementations\\CartService.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Implementations\\CartService.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Implementations\\CartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:42:57.203Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Interfaces\\IAuthService.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Interfaces\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Interfaces\\IAuthService.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Interfaces\\IAuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:24:08.474Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "JwtHelper.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Helpers\\JwtHelper.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Helpers\\JwtHelper.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Helpers\\JwtHelper.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Helpers\\JwtHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T05:26:08.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "UserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\UserRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Repositories\\UserRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\UserRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Repositories\\UserRepository.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAFAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T10:04:20.958Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ECommerceApp.Models.csproj",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\ECommerceApp.Models.csproj",
+              "RelativeDocumentMoniker": "ECommerceApp.Models\\ECommerceApp.Models.csproj",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\ECommerceApp.Models.csproj",
+              "RelativeToolTip": "ECommerceApp.Models\\ECommerceApp.Models.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-07T19:15:51.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "ECommerceAPP.API\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "ECommerceAPP.API\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAwwFUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T05:20:03.507Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "ECommerceApp.DataAccess.csproj",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\ECommerceApp.DataAccess.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-07T06:19:37.364Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "WishlistController.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Controllers\\WishlistController.cs",
+              "RelativeDocumentMoniker": "ECommerceAPP.API\\Controllers\\WishlistController.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Controllers\\WishlistController.cs",
+              "RelativeToolTip": "ECommerceAPP.API\\Controllers\\WishlistController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T06:36:11.484Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "IWishlistRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\IWishlistRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Interfaces\\IWishlistRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\IWishlistRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Interfaces\\IWishlistRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-16T06:39:17.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Models\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\Order.cs",
+              "RelativeToolTip": "ECommerceApp.Models\\Entities\\Order.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAcwCUAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:34:20.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "DbConnectionFactory.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\DbConnectionFactory.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\DbConnectionFactory.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\DbConnectionFactory.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\DbConnectionFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T09:23:21.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "CouponRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\CouponRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Repositories\\CouponRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\CouponRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Repositories\\CouponRepository.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAkwEIAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:38:45.947Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CategoriesController.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Controllers\\CategoriesController.cs",
+              "RelativeDocumentMoniker": "ECommerceAPP.API\\Controllers\\CategoriesController.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\Controllers\\CategoriesController.cs",
+              "RelativeToolTip": "ECommerceAPP.API\\Controllers\\CategoriesController.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAuwD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-10T05:21:35.014Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ProductDtos.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\DTOs\\Product\\ProductDtos.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Models\\DTOs\\Product\\ProductDtos.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\DTOs\\Product\\ProductDtos.cs",
+              "RelativeToolTip": "ECommerceApp.Models\\DTOs\\Product\\ProductDtos.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAAAqwBMAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-09T04:57:55.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ECommerceAPP.API.csproj",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\ECommerceAPP.API.csproj",
+              "RelativeDocumentMoniker": "ECommerceAPP.API\\ECommerceAPP.API.csproj",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\ECommerceAPP.API.csproj",
+              "RelativeToolTip": "ECommerceAPP.API\\ECommerceAPP.API.csproj",
+              "ViewState": "AgIAAAcAAAAAAAAAAABBwAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-07T06:13:15.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Implementations\\ProductService.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Implementations\\ProductService.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Implementations\\ProductService.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Implementations\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:40:13.463Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "CouponService.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Implementations\\CouponService.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Implementations\\CouponService.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Implementations\\CouponService.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Implementations\\CouponService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:42:13.198Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AddressService.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Implementations\\AddressService.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Implementations\\AddressService.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Implementations\\AddressService.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Implementations\\AddressService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:55:06.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Models\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\User.cs",
+              "RelativeToolTip": "ECommerceApp.Models\\Entities\\User.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:16:39.654Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Models\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\Product.cs",
+              "RelativeToolTip": "ECommerceApp.Models\\Entities\\Product.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAQwBsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:23:35.587Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Models\\Entities\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "ECommerceApp.Models\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:36:26.305Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Coupon.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\Coupon.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Models\\Entities\\Coupon.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\Coupon.cs",
+              "RelativeToolTip": "ECommerceApp.Models\\Entities\\Coupon.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:39:01.024Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Category.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\Category.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Models\\Entities\\Category.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\Category.cs",
+              "RelativeToolTip": "ECommerceApp.Models\\Entities\\Category.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:22:41.332Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Address.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\Address.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Models\\Entities\\Address.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Models\\Entities\\Address.cs",
+              "RelativeToolTip": "ECommerceApp.Models\\Entities\\Address.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-07T19:26:55.827Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "InventoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\InventoryRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Repositories\\InventoryRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Repositories\\InventoryRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Repositories\\InventoryRepository.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAmwD0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T12:39:31.459Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
+              "Title": "IUserRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\IUserRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Interfaces\\IUserRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\IUserRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Interfaces\\IUserRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T09:46:59.79Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 53,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAABRAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T09:48:38.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 54,
+              "Title": "IInventoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\IInventoryRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Interfaces\\IInventoryRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\IInventoryRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Interfaces\\IInventoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T10:02:21.509Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 55,
+              "Title": "ICouponRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\ICouponRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Interfaces\\ICouponRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\ICouponRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Interfaces\\ICouponRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T10:02:58.202Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 56,
+              "Title": "ICategoryRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\ICategoryRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Interfaces\\ICategoryRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\ICategoryRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Interfaces\\ICategoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T09:58:20.437Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 57,
+              "Title": "ICartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\ICartRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Interfaces\\ICartRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\ICartRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Interfaces\\ICartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T09:59:59.112Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 58,
+              "Title": "IAddressRepository.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\IAddressRepository.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.DataAccess\\Interfaces\\IAddressRepository.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.DataAccess\\Interfaces\\IAddressRepository.cs",
+              "RelativeToolTip": "ECommerceApp.DataAccess\\Interfaces\\IAddressRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T15:30:56.697Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 59,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\appsettings.json",
+              "RelativeDocumentMoniker": "ECommerceAPP.API\\appsettings.json",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceAPP.API\\appsettings.json",
+              "RelativeToolTip": "ECommerceAPP.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-08T19:34:38.003Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 60,
+              "Title": "IAddressService.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Interfaces\\IAddressService.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Interfaces\\IAddressService.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Interfaces\\IAddressService.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Interfaces\\IAddressService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:52:30.127Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 61,
+              "Title": "ICartService.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Interfaces\\ICartService.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Interfaces\\ICartService.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Interfaces\\ICartService.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Interfaces\\ICartService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:24:46.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 62,
+              "Title": "ICouponService.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Interfaces\\ICouponService.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Interfaces\\ICouponService.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Interfaces\\ICouponService.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Interfaces\\ICouponService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:25:30.828Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 63,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Interfaces\\IProductService.cs",
+              "RelativeDocumentMoniker": "ECommerceApp.Services\\Interfaces\\IProductService.cs",
+              "ToolTip": "C:\\Users\\6136951\\source\\PROJECT\\ECommerceAPP\\ECommerceApp.Services\\Interfaces\\IProductService.cs",
+              "RelativeToolTip": "ECommerceApp.Services\\Interfaces\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-08T19:24:30.194Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
